@@ -8,17 +8,24 @@ Commercial finance and supply chain leaders in Nigerian FMCG operations must bal
 This end-to-end project analyzes 2,500 regional transactions across Lagos, Abuja, Port Harcourt, and Kano to pinpoint profit drivers, credit exposure, and July 2026 inventory demand.
 
 Headline KPIs (H1 2026):
+
 • Net Revenue: ₦2.94 Billion
+
 • Gross Profit: ₦595.9 Million
+
 • Average Gross Margin: 23.76%
+
 • Average Days Sales Outstanding (DSO): 39.8 Days
 
 
 Tech Stack & Analytical Workflow:
 
 • Data Cleaning & Financial Feature Engineering: Python (pandas, numpy) — standardized missing trade discounts, corrected negative stock anomalies, and engineered unit economics (Net Revenue, COGS, Gross Margin %, and Overdue Receivables Flag).
+
 • Analytical Querying: SQL (DuckDB) — aggregated regional P&L performance, DSO exposure by distributor tier, and SKU-level stockout alerts.
+
 • Predictive Demand Forecasting: Python (scikit-learn Linear Regression) — generated July 2026 SKU unit demand forecasts and 20% safety-stock buffers.
+
 • Executive BI Dashboard: Google Looker Studio — built an interactive KPI scorecard, monthly revenue vs. gross profit trend line, regional breakdown, and overdue receivables tracker.
 
 
